@@ -1,4 +1,4 @@
-The ABL plugin for VS Code always requires a configuration file ; it is not meant to be a replacement for the procedure editor in which you can open files and directly compile them. The ABL plugin for VS Code is much more like Progress Developer Studio. The `.project` and `.classpath` files are required to do anything.
+The ABL plugin for VS Code always requires a configuration file ; it is not meant to be a replacement for the procedure editor in which you can open files and directly compile them. The ABL plugin for VS Code is much more like Progress Developer Studio. The `.project` and `.propath` files are required to do anything.
 
 In VS Code, the configuration file is called openedge-project.json, and is always in the root directory of your project. As a JSON file, it is considered a good practice to store it in your code repository.
 
@@ -16,7 +16,7 @@ Open `openedge-project.json`, then use code completion to add the missing attrib
 {
  "name": "Chapter3",
  "version": "1.0",
- "oeversion": "12.7",
+ "oeversion": "12.8",
  "graphicalMode": false,
  "charset": "utf-8",
  "buildPath": [],

@@ -1,4 +1,4 @@
-ℹ️ OpenEdge is installed on `C:\Progress\OpenEdge-12.7`
+ℹ️ OpenEdge is installed on `C:\Progress\OpenEdge-12.8`
 
 Open a command prompt, change the work directory to `C:\Workshop\Chapter3`, and execute `code .`
 [[img/03-01.png]]
@@ -14,7 +14,16 @@ You'll see a notification telling you that you have to configure the OpenEdge ru
 
 Open the VS Code settings, then select ABL configuration, and click on the "Edit in settings.json" link for ABL runtimes:
 [[img/03-05.png]]
-[[img/03-06.png]]
+
+```json
+"abl.configuration.runtimes.default": "12.8",
+"abl.configuration.runtimes": [
+  {
+    "name": "12.8",
+    "path": "C:\\Progress\\Openedge-12.8"
+  }
+]
+```
 
 Note that even if there's content assist for version numbers, you can specify any value here. The value can then be reused in any project configuration file.
 

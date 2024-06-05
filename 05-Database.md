@@ -4,7 +4,7 @@ An OpenEdge project without a database connection is almost pointless! We'll con
   "dbConnections": [
     {
       "name": "sp2k",
-      "connect": "-db target/db/sports2000 -ld sp2k -RO",
+      "connect": "-db db/sports2000 -ld sp2k -RO",
       "dumpFile": "dump/sports2000.df",
       "aliases": [
         "sports"

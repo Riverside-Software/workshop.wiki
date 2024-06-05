@@ -70,12 +70,16 @@ The content of the file should be:
 {
   "abl.configuration.runtimes": [
     {
-        "name": "12.7",
-        "path": "C:\\Progress\\OpenEdge-12.7"
+        "name": "12.8",
+        "path": "C:\\Progress\\OpenEdge-12.8"
     }
   ]
 }
 ```
 
 Restart the language server.
+
+---
+
+[Next chapter](12-DotNet)
 

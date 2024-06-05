@@ -25,7 +25,7 @@ First, let's create a new task to start an OpenEdge application. Add this sectio
         "-nosplash", "-debugReady", "3099"
     ],
     "windows": {
-        "command": "C:\\Progress\\OpenEdge-12.7\\bin\\prowin.exe"
+        "command": "C:\\Progress\\OpenEdge-12.8\\bin\\prowin.exe"
     },
     "presentation": {
         "reveal": "silent",
@@ -34,7 +34,7 @@ First, let's create a new task to start an OpenEdge application. Add this sectio
     },
     "options": {
         "env": {
-            "DLC": "C:\\Progress\\OpenEdge-12.7"
+            "DLC": "C:\\Progress\\OpenEdge-12.8"
         }
     },
     "problemMatcher": []
@@ -48,14 +48,14 @@ And then execute it. You'll see this message:
 Click on OK to discard the message. Open ProEnv, and execute `prodebugenable -enable-all`:
 ```
 proenv>prodebugenable -enable-all
-OpenEdge Release 12.7 as of Fri Apr 21 08:42:13 EDT 2023
+OpenEdge Release 12.8 as of Fri Apr 21 08:42:13 EDT 2023
 
 ==============================================================================
         PROGRESS Debug Enabler
 ==============================================================================
 
 Debugging is enabled for the Progress 4GL installed in
-C:\Progress\OPENED~2.7.
+C:\Progress\OPENED~2.8.
 proenv>
 ```
 
@@ -80,7 +80,8 @@ We'll now create the debugger configuration in VS Code ; create `.vscode/launch.
       "request": "attach",
       "hostname": "localhost",
       "mode": "legacy",
-      "port": "3099",
+      "port": 3099,
+      "pause": true,
       "localRoot": "${workspaceFolder}"
     }
   ]

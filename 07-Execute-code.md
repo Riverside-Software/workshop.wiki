@@ -30,7 +30,7 @@ Create a file `.vscode/tasks.json` in the project:
                 "test2.p"
             ],
             "windows": {
-                "command": "C:\\Progress\\OpenEdge-12.7\\bin\\_progres.exe"
+                "command": "C:\\Progress\\OpenEdge-12.8\\bin\\_progres.exe"
             },
             "presentation": {
                 "reveal": "silent",
@@ -39,8 +39,8 @@ Create a file `.vscode/tasks.json` in the project:
             },
             "options": {
                 "env": {
-                    "DLC": "C:\\Progress\\OpenEdge-12.7",
-                    "PROPATH": "target/build,C:\\Progress\\OpenEdge-12.7\\tty\\netlib\\openedge.net.pl,C:\\Progress\\OpenEdge-12.7\\tty\\openedge.core.pl"
+                    "DLC": "C:\\Progress\\OpenEdge-12.8",
+                    "PROPATH": "target/build,C:\\Progress\\OpenEdge-12.8\\tty\\netlib\\openedge.net.pl,C:\\Progress\\OpenEdge-12.8\\tty\\openedge.core.pl"
                 }
             },
             "problemMatcher": []
@@ -85,7 +85,7 @@ Add this section to .vscode/tasks.json:
                 "-nosplash"
             ],
             "windows": {
-                "command": "C:\\Progress\\OpenEdge-12.7\\bin\\prowin.exe"
+                "command": "C:\\Progress\\OpenEdge-12.8\\bin\\prowin.exe"
             },
             "presentation": {
                 "reveal": "silent",
@@ -94,7 +94,7 @@ Add this section to .vscode/tasks.json:
             },
             "options": {
                 "env": {
-                    "DLC": "C:\\Progress\\OpenEdge-12.7"
+                    "DLC": "C:\\Progress\\OpenEdge-12.8"
                 }
             },
             "problemMatcher": []

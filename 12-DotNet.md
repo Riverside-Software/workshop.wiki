@@ -38,3 +38,7 @@ Restart the language server. You will see one line saying `Read catalog cache in
 This means that the JSON file has been loaded by the language server. You can now try code completion on .Net objects:
 [[img/12-04.png]]
 
+---
+
+[Next chapter](13-VariousActions)
+
