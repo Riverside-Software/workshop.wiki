@@ -1,27 +1,26 @@
-Open a command prompt, change the work directory to `C:\Workshop\Chapter2`, and execute `code .` (don't forget the . after code)
+1. Open a command prompt, change the working directory to `C:\Workshop\Chapter2`, and execute `code .` (don't forget the `.` after `code`).
 
-[[img/02-01.png]]
+   ![Command Prompt](img/02-01.png)
 
-Just below the menu bar, you'll see an information message about "Restricted Mode". Click on the "Manage" link:
+2. Just below the menu bar, you'll see an information message about "Restricted Mode". Click on the "Manage" link.
 
-[[img/02-04.png]]
+   ![Restricted Mode](img/02-04.png)
 
-Then click on the "Trust parent" button:
+3. Then click on the "Trust parent" button.
 
-[[img/02-02.png]]
+   ![Trust Parent](img/02-02.png)
 
-In the explorer view on the left, click on "service.ps1" to open the file. A popup window will ask you to install the Powershell extension. Click on Install.
+4. In the explorer view on the left, click on "service.ps1" to open the file. A popup window will ask you to install the PowerShell extension. Click on "Install".
 
-[[img/02-03.png]]
+   ![PowerShell Extension](img/02-03.png)
 
-Once installed, you'll add code completion, hover, run, format for the Powershell language.
+5. Once installed, you'll have access to code completion, hover, run, and format features for the PowerShell language:
+   - **Code completion**: Type anything, then press `Ctrl + Space`.
+   - **Hover**: Pass the mouse cursor over any function or variable name.
+   - **Run**: Press `F8`.
+   - **Format**: Press `Alt + Shift + F`.
 
-* Code completion: type anything then Ctrl + Space
-* Hover: pass the mouse cursor over any function or variable name
-* Run: type F8
-* Format: type Alt Shift F.
-
-Read [[https://code.visualstudio.com/docs/getstarted/userinterface]]
+For more information, read the [VS Code User Interface documentation](https://code.visualstudio.com/docs/getstarted/userinterface).
 
 ---
 

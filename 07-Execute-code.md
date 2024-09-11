@@ -1,68 +1,70 @@
-Code can be executed via the F2 keyboard shortcut. This executes the current procedure with `_progres -b`, and with the propath and set of database connections configured for the project. This may not be very useful in the context of real application, especially when a different set of database connections is required, or specific startup parameters. VS Code has the ability to configure external tasks, and store them as JSON so they can be stored in the code repository and shared with all the developers. Full documentation can be found here: https://code.visualstudio.com/docs/editor/tasks
+1. Code can be executed using the `F2` keyboard shortcut. This runs the current procedure with `_progres -b`, using the Propath and set of database connections configured for the project. However, this might not be very useful in the context of a real application, especially when different database connections or specific startup parameters are required.
 
-ℹ️ Ctrl + 1 in VSCode puts the focus back to the editor (if the focus was on the output view for example).
+   Visual Studio Code allows you to configure external tasks and store them as JSON files. These configurations can be stored in the code repository and shared with all developers. For more details, refer to the [full documentation](https://code.visualstudio.com/docs/editor/tasks).
 
-## Execute TTY application
+   ℹ️ Ctrl + 1 in VSCode puts the focus back to the editor (if the focus was on the output view for example).
 
-Create a file `.vscode/tasks.json` in the project:
-```json
-{
-    "version": "2.0.0",
-    "tasks": [
+2. Create a file named `.vscode/tasks.json` in the current project directory. This file will store the task configurations for running your code:
+
+   ```json
+    {
+      "version": "2.0.0",
+      "tasks": [
         {
-            "label": "My TTY Application",
-            "type": "process",
-            "command": "/path/to/nowhere",
-            "args": [
-                "-basekey",
-                "INI",
-                "-ininame",
-                "conf/empty.ini",
-                "-db",
-                "sports2000",
-                "-H",
-                "localhost",
-                "-S",
-                "12345",
-                "-cpinternal",
-                "iso8859-15",
-                "-p",
-                "test2.p"
-            ],
-            "windows": {
-                "command": "C:\\Progress\\OpenEdge-12.8\\bin\\_progres.exe"
-            },
-            "presentation": {
-                "reveal": "silent",
-                "panel": "new",
-                "focus": true
-            },
-            "options": {
-                "env": {
-                    "DLC": "C:\\Progress\\OpenEdge-12.8",
-                    "PROPATH": "target/build,C:\\Progress\\OpenEdge-12.8\\tty\\netlib\\openedge.net.pl,C:\\Progress\\OpenEdge-12.8\\tty\\openedge.core.pl"
-                }
-            },
-            "problemMatcher": []
+          "label": "My TTY Application",
+          "type": "process",
+          "command": "/path/to/nowhere",
+          "args": [
+            "-basekey",
+            "INI",
+            "-ininame",
+            "conf/empty.ini",
+            "-db",
+            "sports2000",
+            "-H",
+            "localhost",
+            "-S",
+            "12345",
+            "-cpinternal",
+            "iso8859-15",
+            "-p",
+            "test2.p"
+          ],
+          "windows": {
+            "command": "C:\\Progress\\OpenEdge-12.8\\bin\\_progres.exe"
+          },
+          "presentation": {
+            "reveal": "silent",
+            "panel": "new",
+            "focus": true
+          },
+          "options": {
+            "env": {
+              "DLC": "C:\\Progress\\OpenEdge-12.8",
+              "PROPATH": "target/build,C:\\Progress\\OpenEdge-12.8\\tty\\netlib\\openedge.net.pl,C:\\Progress\\OpenEdge-12.8\\tty\\openedge.core.pl"
+            }
+          },
+          "problemMatcher": []
         }
-    ]
-}
-```
+      ]
+    }
+   ```
 
-Open a Proenv in the terminal tab, then go to the C:\Workshop\db directory and execute `startDb.bat`. You should have a database broker running on port 12345.
-[[img/07-01.png]]
+3. Open a Proenv terminal in Visual Studio Code, navigate to the `C:\Workshop\db` directory, and run `startDb.bat`. This will start a database broker on port 12345.
 
-It is then possible to execute tasks from the Terminal menu, then "Run task". Select the task you want to execute (there's only one at this stage) ; a new terminal will be opened with your _progres application.
+   [[img/07-01.png]]
 
-[[img/07-02.png]]
-[[img/07-03.png]]
+4. You can execute tasks from the Terminal menu by selecting "Run Task". Choose the task you want to execute (there should be only one at this stage). A new terminal will open with your `_progres` application running.
 
-If you remove the `quit` statement from test2.p and execute again the same task, you'll end up in the Procedure Editor (as if that was started from the command line).
+   [[img/07-02.png]]
 
-## Execute GUI application
+   [[img/07-03.png]]
 
-Add this section to .vscode/tasks.json:
-```json
+   If you remove the `QUIT` statement from `test2.p` and execute the same task again, you will enter the Procedure Editor, similar to starting it from the command line.
+
+5. We will now add a GUI application startup task. Add the following section to the existing `.vscode/tasks.json` file:
+
+   ```json
         {
             "label": "My GUI Application",
             "type": "process",
@@ -99,11 +101,11 @@ Add this section to .vscode/tasks.json:
             },
             "problemMatcher": []
         }
-```
+   ```
 
-Then execute the GUI application with the same shortcut as the TTY application.
+6. Then execute the GUI application using the same shortcut as for the TTY application.
 
-[[img/07-04.png]]
+   [[img/07-04.png]]
 
 ---
 

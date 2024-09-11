@@ -1,18 +1,20 @@
-* Start Microsoft Edge, and go to the [VS Code download page](https://code.visualstudio.com):
+1. Open Microsoft Edge and navigate to the [VS Code download page](https://code.visualstudio.com).
 
-[[img/01-01.png]]
+   ![Download Page](img/01-01.png)
 
-Click on the Download button, and execute installer. Note that the workshop is executed on Amazon EC2 instances with an Administrator account, so you'll see this message:
+2. Click the "Download" button and run the installer. Since the workshop is conducted on Amazon EC2 instances with an Administrator account, you might see the following message:
 
-[[img/01-02.png]]
+   ![Administrator Message](img/01-02.png)
 
-You can safely discard the message, and proceed with the installation (use the default settings). Start VS Code, and select your favorite color theme.
+   You can safely ignore this message and proceed with the installation using the default settings.
 
-[[img/01-03.png]]
+3. Once the installation is complete, start VS Code and choose your preferred color theme.
 
-Right click on the VS Code icon in the task bar, and select "Pin to taskbar".
+   ![VS Code Theme](img/01-03.png)
 
-[[img/01-04.png]]
+4. Right-click the VS Code icon in the taskbar and select "Pin to taskbar" for easy access.
+
+   ![Pin to Taskbar](img/01-04.png)
 
 ---
 

@@ -1,30 +1,37 @@
-ℹ️ OpenEdge is installed on `C:\Progress\OpenEdge-12.8`
+ℹ️ OpenEdge is installed at `C:\Progress\OpenEdge-12.8`.
 
-Open a command prompt, change the work directory to `C:\Workshop\Chapter3`, and execute `code .`
-[[img/03-01.png]]
+1. Open a command prompt, change the working directory to `C:\Workshop\Chapter3`, and execute `code .` (ensure you include the `.` after `code`).
 
-Open the extensions tab, and search for ABL extensions.
-[[img/03-02.png]]
+   ![Command Prompt](img/03-01.png)
 
-Choose the one from "Riverside Software", and install it.
-[[img/03-03.png]]
+2. Open the Extensions tab in VS Code and search for "ABL extensions".
 
-You'll see a notification telling you that you have to configure the OpenEdge runtime paths. 
-[[img/03-04.png]]
+   ![Extensions Tab](img/03-02.png)
 
-Open the VS Code settings, then select ABL configuration, and click on the "Edit in settings.json" link for ABL runtimes:
-[[img/03-05.png]]
+3. Select the extension from "Riverside Software" and install it.
 
-```json
-"abl.configuration.runtimes": [
-  {
-    "name": "12.8",
-    "path": "C:\\Progress\\Openedge-12.8"
-  }
-]
-```
+   ![Riverside Software Extension](img/03-03.png)
 
-Note that even if there's content assist for version numbers, you can specify any value here. The value can then be reused in any project configuration file.
+4. After installation, you'll receive a notification to configure the OpenEdge runtime paths.
+
+   ![Runtime Paths Notification](img/03-04.png)
+
+5. Open the VS Code settings, navigate to the ABL configuration section, and click on the "Edit in settings.json" link for ABL runtimes.
+
+   ![Edit in settings.json](img/03-05.png)
+
+6. Add the following configuration to the `settings.json` file:
+
+   ```json
+   "abl.configuration.runtimes": [
+     {
+       "name": "12.8",
+       "path": "C:\\Progress\\OpenEdge-12.8"
+     }
+   ]
+   ```
+
+Note: Although there is content assist for version numbers, you can specify any value here. This value can then be reused in any project configuration file.
 
 ---
 

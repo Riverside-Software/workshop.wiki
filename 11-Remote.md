@@ -1,83 +1,95 @@
-Visual Studio Code Remote Development allows you to use a container, remote machine, or the [Windows Subsystem for Linux](https://learn.microsoft.com/windows/wsl) (WSL) as a full-featured development environment. Full documentation can be read [here](https://code.visualstudio.com/docs/remote/ssh-tutorial).
+1. Visual Studio Code Remote Development enables you to leverage a container, remote machine, or the [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/windows/wsl) as a comprehensive development environment. For detailed documentation, visit the [official guide](https://code.visualstudio.com/docs/remote/ssh-tutorial).
 
-In our workshop, we'll connect your own laptop to the EC2 instance over an SSH connection. The SSH server is already configured on the EC2 instance, you can start it from the Windows Services. Click on the start button of the "OpenSSH SSH Server":
-[[img/11-01.png]]
+   In our workshop, you will connect your laptop to the EC2 instance over an SSH connection. The SSH server is already configured on the EC2 instance, you can start it from the Windows Services. Click on the start button of the "OpenSSH SSH Server":
 
-Install VS Code on your own machine, and the "Remote - SSH" extension from Microsoft:
-[[img/11-02.png]]
+   [[img/11-01.png]]
 
-SSH connection is usually done with private / public key. Save the private key to a text file on your machine:
-```
------BEGIN OPENSSH PRIVATE KEY-----
-b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
-QyNTUxOQAAACDQZTGNB/lO5YWgrMWcXqb3DyaLi4c0zHgZ2FxSlE1SYAAAAKCDhZzOg4Wc
-zgAAAAtzc2gtZWQyNTUxOQAAACDQZTGNB/lO5YWgrMWcXqb3DyaLi4c0zHgZ2FxSlE1SYA
-AAAEAn2ey3ReyxZGOx8V6caYGXZgGSZWBeGpn2sFAgMZ9jm9BlMY0H+U7lhaCsxZxepvcP
-JouLhzTMeBnYXFKUTVJgAAAAHWFkbWluaXN0cmF0b3JARUMyQU1BWi1DVkdJTEJJ
------END OPENSSH PRIVATE KEY-----
-```
-You can use any file name for this private key.
+2. Install Visual Studio Code on your machine and add the "Remote - SSH" extension from Microsoft:
 
-In VS Code, execute the command "Open SSH Configuration File...":
-[[img/11-03.png]]
+   [[img/11-02.png]]
 
-Select the config file in your user directory. As the location depends on your user name, you'll see something different on your machine:
-[[img/11-04.png]]
+3. SSH connections are typically established using a private/public key pair. Save your private key to a text file on your machine:
 
-The file can already be present ; in this case, append new lines at the end of the file:
-[[img/11-05.png]]
+   ```
+   -----BEGIN OPENSSH PRIVATE KEY-----
+   b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
+   QyNTUxOQAAACDQZTGNB/lO5YWgrMWcXqb3DyaLi4c0zHgZ2FxSlE1SYAAAAKCDhZzOg4Wc
+   zgAAAAtzc2gtZWQyNTUxOQAAACDQZTGNB/lO5YWgrMWcXqb3DyaLi4c0zHgZ2FxSlE1SYA
+   AAAEAn2ey3ReyxZGOx8V6caYGXZgGSZWBeGpn2sFAgMZ9jm9BlMY0H+U7lhaCsxZxepvcP
+   JouLhzTMeBnYXFKUTVJgAAAAHWFkbWluaXN0cmF0b3JARUMyQU1BWi1DVkdJTEJJ
+   -----END OPENSSH PRIVATE KEY-----
+   ```
 
-Add those lines at the end of the file. You'll have to modify the HostName and IdentityFile values to match your environment.
-```
-Host EC2
-  HostName ec2-52-50-108-156.eu-west-1.compute.amazonaws.com
-  User administrator
-  IdentityFile C:\Users\GillesQUERRET\Desktop\ec2.txt
-```
+   You can use any file name for this private key.
 
-When done, execute command "Connect to Host":
-[[img/11-06.png]]
+4. In VS Code, execute the command "Open SSH Configuration File..." from the Command Palette (`Ctrl + Shift + P`). This will allow you to edit your SSH configuration file directly within the editor.
 
-And select "EC2" entry.
-[[img/11-07.png]]
+   [[img/11-03.png]]
 
-That will open a new window, with a purple status bar (which means Remove Development VS Code). The bottom left corner also shows "SSH: EC2", so you know that you're connected to the EC2 instance through SSH.
+5. Select the SSH configuration file located in your user directory. The exact path will vary based on your username and operating system. Typically, it is found at `~/.ssh/config` on Unix-based systems or `C:\Users\<YourUsername>\.ssh\config` on Windows.
 
-[[img/11-08.png]]
+   [[img/11-04.png]]
 
- You can now click on the "Open Folder" link, and select "C:\workshop\Chapter3".
+   If the file already exists, append the new lines at the end of the file:
 
-[[img/11-09.png]]
+   [[img/11-05.png]]
 
-Select the "Trust authors" to confirm that the directory is safe, then open src/test1.p.
+6. Add those lines at the end of the file. You'll have to modify the HostName and IdentityFile values to match your environment.
 
-[[img/11-10.png]]
+   ```
+   Host EC2
+     HostName ec2-52-50-108-156.eu-west-1.compute.amazonaws.com
+     User administrator
+     IdentityFile C:\Users\gquerret\Desktop\ec2.txt
+   ```
+7. Once you have saved the configuration, execute the command "Connect to Host" from the Command Palette (`Ctrl + Shift + P`). This will establish the SSH connection using the settings you just configured.
 
-You'll see that the files are exactly where you saved them in the previous chapters. Just one detail: there's no syntax highlight, and nothing happens when you save the file. The reason is that extensions are handled differently by the local VS Code and the remote VS Code. Open the Extensions tab, search for "OpenEdge ABL" (by Riverside Software), and click on the "Install in SSH: EC2" button:
+   [[img/11-06.png]]
 
-[[img/11-11.png]]
+   Select "EC2" entry.
 
+   [[img/11-07.png]]
 
-After the installation of the plugin, the language server will fail to start:
-[[img/11-13.png]]
+8. This action will open a new window with a purple status bar, indicating that you are in Remote Development mode in VS Code. Additionally, the bottom left corner will display "SSH: EC2", confirming that you are connected to the EC2 instance via SSH.
 
-Configuration is also handled differently in Remote Development. Execute command "Open remote settings (JSON)" to configure the location of OpenEdge installs. 
+   [[img/11-08.png]]
 
-[[img/11-12.png]]
+9. Click on the "Open Folder" link, and navigate to `C:\workshop\Chapter3`. Select this folder to open it in the remote environment.
 
-The content of the file should be:
-```json
-{
-  "abl.configuration.runtimes": [
+   [[img/11-09.png]]
+
+10. Select "Trust authors" to confirm that the directory is safe. Once trusted, open `src/test1.p` to begin working with the file.
+
+    [[img/11-10.png]]
+
+11. You'll see that the files are exactly where you saved them in the previous chapters. However, you might notice that there's no syntax highlighting, and nothing happens when you save the file. This is because extensions are managed separately by the local VS Code and the remote VS Code environment. 
+
+    To resolve this, open the Extensions tab, search for "OpenEdge ABL" (by Riverside Software), and click on the "Install in SSH: EC2" button. This will install the extension in the remote environment, enabling syntax highlighting and other features.
+
+    [[img/11-11.png]]
+
+12. After installing the plugin, you might encounter an issue where the language server fails to start:
+
+    [[img/11-13.png]]
+
+13. Configuration is also handled differently in Remote Development. Execute the command "Preferences: Open Remote Settings (JSON)" from the Command Palette (`Ctrl + Shift + P`) to configure the location of OpenEdge installations.
+
+    [[img/11-12.png]]
+
+    The content of the file should be:
+
+    ```json
     {
-        "name": "12.8",
-        "path": "C:\\Progress\\OpenEdge-12.8"
+      "abl.configuration.runtimes": [
+        {
+          "name": "12.8",
+          "path": "C:\\Progress\\OpenEdge-12.8"
+        }
+     ]
     }
-  ]
-}
-```
+    ```
 
-Restart the language server.
+15. Restart the language server.
 
 ---
 
