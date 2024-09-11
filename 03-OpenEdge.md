@@ -16,7 +16,6 @@ Open the VS Code settings, then select ABL configuration, and click on the "Edit
 [[img/03-05.png]]
 
 ```json
-"abl.configuration.runtimes.default": "12.8",
 "abl.configuration.runtimes": [
   {
     "name": "12.8",
