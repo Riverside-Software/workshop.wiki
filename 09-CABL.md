@@ -1,6 +1,6 @@
 1. CABL (Code Analyzer for ABL) is a tool developed by Riverside Software that reports bugs, vulnerabilities, and other bad practices in your source code. It requires a license to execute the full set of rules. Without a license, CABL will only execute sample rules from the commercial set, such as detecting unused variables.
 
-   Starting in August 2024, CABL will be available as a separate VS Code extension. You can download the latest version's VSIX file [here](https://github.com/Riverside-Software/sonarlint-vscode/releases/tag/V4.8.99001). To install it, execute the "Install VSIX file" action in VS Code and select the downloaded file. Note that the extension will also be available on the VS Code marketplace later this year.
+   Starting in August 2024, CABL will be available as a separate VS Code extension. You can download the latest version's VSIX file [here](https://github.com/Riverside-Software/sonarlint-vscode/releases/tag/V4.10.99001). To install it, execute the "Install VSIX file" action in VS Code and select the downloaded file. Note that the extension will also be available on the VS Code marketplace later this year.
 
    [[img/09-01.png]]
 
