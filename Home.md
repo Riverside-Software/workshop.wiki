@@ -1,2 +1,2 @@
-Continue the workshop [here](01-Install)
+Start workshop [here](01-Install)
 
