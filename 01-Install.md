@@ -8,7 +8,7 @@
 
    You can safely ignore this message and proceed with the installation using the default settings.
 
-3. Once the installation is complete, start VS Code and choose your preferred color theme.
+3. Once the installation is complete, start VS Code and proceed with the "Get Started" guide. Do not enable Copilot for now.
 
    ![VS Code Theme](img/01-03.png)
 
@@ -18,4 +18,4 @@
 
 ---
 
-[Next chapter](02-Intro)
+[Next chapter](03-OpenEdge)
