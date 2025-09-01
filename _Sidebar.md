@@ -1,7 +1,6 @@
 ### Table of contents
 
 * [01 - Install](01-Install)
-* [02 - Intro](02-Intro)
 * [03 - OpenEdge](03-OpenEdge)
 * [04 - OpenEdge Project](04-OpenEdgeProject)
 * [05 - Database](05-Database)
