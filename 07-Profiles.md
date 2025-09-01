@@ -36,14 +36,14 @@
 
 2. Restart the language server. You can hover the cursor over the status bar to see the profile currently being used by the project. Since we haven't switched to a different profile, the default profile is in use.
 
-   [[img/08-01.png]]
+   [[img/07-01.png]]
 
 3. Use the command "ABL: Switch Project to Profile" and select "GUI". This action will restart the language server with the GUI profile. All procedures in the `src` directory will be automatically compiled. Since the build directory is set to `target/build-gui`, this directory will be created at startup.
 
-   [[img/08-02.png]]
+   [[img/07-02.png]]
 
 4. The current profile is stored in `.vscode/profile.json`. This ensures that if you restart VS Code, you will remain in the same profile. To prevent this file from being tracked by your source code repository, make sure it is included in your `.gitignore` file.
 
 ---
 
-[Next chapter](09-CABL)
+[Next chapter](08-CABL)

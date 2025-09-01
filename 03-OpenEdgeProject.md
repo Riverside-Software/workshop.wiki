@@ -6,11 +6,11 @@
 
    * The status bar shows "No project found".
 
-     ![No Project Found](img/04-01.png)
+     ![No Project Found](img/03-01.png)
 
    * The language server output displays an error.
 
-     ![Language Server Error](img/04-02.png)
+     ![Language Server Error](img/03-02.png)
 
 2. Edit `openedge-project.json`, then use code completion to add the missing attributes, or copy and paste the following lines:
 
@@ -31,7 +31,7 @@
      * The `builder.lock` file is managed by the language server. If you attempt to open multiple instances of VS Code within the same project, the language server will report an error indicating that this file is locked.
      * `clientlog0.log` and `stdout0.log`: the standard output of the AVM is redirected to `stdout0.log`, and the AVM is started with the `-clientlog clientlog0.log` option. These log files contain valuable information that can help with troubleshooting and understanding the compilation process.
 
-     [[img/04-03.png]]
+     [[img/03-03.png]]
 
 3. You can now open `src/test1.p` in VS Code and add code to the procedure. After saving the file, you might notice that syntax errors are not reported in VS Code. This happens because the language server monitors source directories for file changes, and no source directories have been defined in the configuration file. To resolve this, add a source directory in `openedge-project.json`:
 
@@ -47,20 +47,20 @@
 
    After making the modifications, restart the language server. You should see in the output that the source entry has been successfully added:
 
-   [[img/04-04.png]]
+   [[img/03-04.png]]
 
    The language server output will indicate that files are being compiled during startup:
 
-   [[img/04-05.png]]
+   [[img/03-05.png]]
 
    Procedures and classes are compiled at startup if there is no rcode in the build directory. There is no "Check syntax" button; use `Ctrl + S` to save the file, and the language server will compile it in the background. Compilation errors will be underlined in red within the file. Additionally, the Problems view will display any compilation errors.
 
-   [[img/04-06.png]]
+   [[img/03-06.png]]
 
    You can filter the "Problems" view to show issues only for the active file:
 
-   [[img/04-07.png]]
+   [[img/03-07.png]]
 
 ---
 
-[Next chapter](05-Database)
+[Next chapter](04-Database)

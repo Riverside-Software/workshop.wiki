@@ -52,13 +52,13 @@
 
 3. Open a Proenv terminal in Visual Studio Code, navigate to the `C:\Workshop\db` directory, and run `startDb.bat`. This will start a database broker on port 12345.
 
-   [[img/07-01.png]]
+   [[img/06-01.png]]
 
 4. You can execute tasks from the Terminal menu by selecting "Run Task". Choose the task you want to execute (there should be only one at this stage). A new terminal will open with your `_progres` application running.
 
-   [[img/07-02.png]]
+   [[img/06-02.png]]
 
-   [[img/07-03.png]]
+   [[img/06-03.png]]
 
    If you remove the `QUIT` statement from `test2.p` and execute the same task again, you will enter the Procedure Editor, similar to starting it from the command line.
 
@@ -105,8 +105,8 @@
 
 6. Then execute the GUI application using the same shortcut as for the TTY application.
 
-   [[img/07-04.png]]
+   [[img/06-04.png]]
 
 ---
 
-[Next chapter](08-Profiles)
+[Next chapter](07-Profiles)

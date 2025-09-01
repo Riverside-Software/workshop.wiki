@@ -43,7 +43,7 @@
 
 2. Execute this newly created task. You should see a message indicating that the 4GL (marketing department never used the debugger...) engine is not ready for debugging:
 
-   [[img/10-01.png]]
+   [[img/09-01.png]]
 
    Click on OK to discard the message.
    
@@ -66,11 +66,11 @@
 
 4. You can now restart the task. You should see a message indicating that the process is ready for debugging.
 
-   [[img/10-02.png]]
+   [[img/09-02.png]]
 
    Click on OK to discard the message and execute the procedure. You should see a message window.
 
-   [[img/10-03.png]]
+   [[img/09-03.png]]
 
    Press space bar to exit the ABL application.
 
@@ -96,19 +96,19 @@
 
 6. Open the "Run and Debug" view by pressing `Ctrl + Shift + D`. You will see an entry in the dropdown menu at the top of the view.
 
-   [[img/10-04.png]]
+   [[img/09-04.png]]
 
 7. Start the GUI task again in debugger mode. When the "Use port 3099..." dialog box appears, click on the green arrow next to "Attach to ABL process". VS Code will switch to the "Debug Console" view.
 
-   [[img/10-05.png]]
+   [[img/09-05.png]]
 
 8. Click the OK button in the "Use port 3099..." dialog box. The AVM session will suspend at line 12, as shown in the "Call Stack" panel. You can inspect the content of the variables in the "Variables" panel.
 
-   [[img/10-06.png]]
+   [[img/09-06.png]]
 
 9. You can control the execution of the process using the debugging controls in the top center of the window. These controls allow you to continue, pause, step over, step into, and step out of the code.
 
-   [[img/10-07.png]]
+   [[img/09-07.png]]
 
    You can also use the following keyboard shortcuts to control the execution flow:
 
@@ -119,15 +119,18 @@
 
 10. Breakpoints can be set by clicking in the left gutter:
 
-    [[img/10-08.png]]
+    [[img/09-08.png]]
 
 11. You can now experiment with the debugger. Here are a few examples:
 
     - Add executable statements in an include file. The debugger will follow the include stack.
     - Add buffers to temp-tables or database tables, and watch the content of those buffers.
     - Add procedures, functions, and objects, then observe the call stack, parameters, and variables.
+	
+12. To end up the debugger session, use **shift + F5** or red disconnect button :
 
+    ![Disconnect](img/09-09.png)
 
 ---
 
-[Next chapter](11-Remote)
+[Next chapter](10-Remote)

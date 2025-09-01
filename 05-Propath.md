@@ -8,7 +8,7 @@
 
 2. Restart the language server ; an error will be thrown.
 
-   [[img/06-01.png]]
+   [[img/05-01.png]]
 
    The language server reports an error because the specified propath does not exist on disk. To resolve this issue, create the directory and restart the language server.
    
@@ -24,7 +24,7 @@
 
    Code completion will now be available for the temp-table if you add the reference in `src/test1.p`:
 
-   [[img/06-02.png]]
+   [[img/05-02.png]]
 
    Due to a bug in the language server, code completion for file names in propath entries is not available. However, it works for file names in source directories. You can use F12 (or right-click and select "Go to Definition") while the caret is within the curly braces to open the include file.
 
@@ -39,7 +39,7 @@
 
    Restart the language server. Code completion will be available for class names:
 
-   [[img/06-03.png]]
+   [[img/05-03.png]]
 
    Note that accepting a class name will automatically add the `USING` statement if required. There are multiple enhancement requests regarding the style of `USING` statements, and addressing these is high on the priority list.
 
@@ -95,8 +95,8 @@
     quit.
    ```
 
-   [[img/06-04.png]]
+   [[img/05-04.png]]
 
 ---
 
-[Next chapter](07-Execute-code)
+[Next chapter](06-Execute-code)

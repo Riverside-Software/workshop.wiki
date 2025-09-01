@@ -29,21 +29,21 @@
 
 5. Execute the task `ABL: Generate assembly catalog`. A popup window will be displayed:
 
-   [[img/12-01.png]]
+   [[img/11-01.png]]
 
 6. The expected generation time in our environment is around 30 seconds, but it can be much longer in your environment, depending on the assemblies you use. Once the process is complete, you'll see a new file named `.builder/catalog.json`. Ensure that this file contains several entries (it will likely be thousands of lines long).
 
-   [[img/12-02.png]]
+   [[img/11-02.png]]
 
 7. Restart the language server. You should see a message indicating `Read catalog cache in 200 ms` (the time may vary).
    
-   [[img/12-03.png]]
+   [[img/11-03.png]]
 
    This indicates that the JSON file has been successfully loaded by the language server. You can now use code completion on .NET objects:
 
-   [[img/12-04.png]]
+   [[img/11-04.png]]
 
 ---
 
-[Next chapter](13-VariousActions)
+[Next chapter](12-VariousActions)
 
