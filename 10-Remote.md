@@ -20,7 +20,7 @@
    -----END OPENSSH PRIVATE KEY-----
    ```
 
-   You can use any file name for this private key.
+   You can use any file name for this private key. Make sure to add a newline character at the end of the file. 
 
 4. In VS Code, execute the command "Open SSH Configuration File..." from the Command Palette (`Ctrl + Shift + P`). This will allow you to edit your SSH configuration file directly within the editor.
 
