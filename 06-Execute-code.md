@@ -31,7 +31,7 @@
             "test2.p"
           ],
           "windows": {
-            "command": "C:\\Progress\\OpenEdge-12.8\\bin\\_progres.exe"
+            "command": "${command:abl.getDlcDirectory}\\bin\\_progres.exe"
           },
           "presentation": {
             "reveal": "silent",
@@ -40,8 +40,8 @@
           },
           "options": {
             "env": {
-              "DLC": "C:\\Progress\\OpenEdge-12.8",
-              "PROPATH": "target/build,C:\\Progress\\OpenEdge-12.8\\tty\\netlib\\openedge.net.pl,C:\\Progress\\OpenEdge-12.8\\tty\\openedge.core.pl"
+              "DLC": "${command:abl.getDlcDirectory}",
+              "PROPATH": "target/build,${command:abl.getDlcDirectory}\\tty\\netlib\\openedge.net.pl,${command:abl.getDlcDirectory}\\tty\\openedge.core.pl"
             }
           },
           "problemMatcher": []
@@ -87,7 +87,7 @@
                 "-nosplash"
             ],
             "windows": {
-                "command": "C:\\Progress\\OpenEdge-12.8\\bin\\prowin.exe"
+                "command": "${command:abl.getDlcDirectory}\\bin\\prowin.exe"
             },
             "presentation": {
                 "reveal": "silent",
@@ -96,7 +96,7 @@
             },
             "options": {
                 "env": {
-                    "DLC": "C:\\Progress\\OpenEdge-12.8"
+                    "DLC": "${command:abl.getDlcDirectory}"
                 }
             },
             "problemMatcher": []
